@@ -1,3 +1,16 @@
+
+
+**COMPANY**: CODTECH IT SOLUTIONS
+
+**NAME**: Shivam singh
+
+**INTERN ID**: CT04DZ2310
+
+**DOMAIN**: Mern Stack Web Development
+
+**BATCH DURATION**: from August 2nd, 2025 to September 2nd, 2025.
+
+
 # ✨ Full Stack Realtime Chat App ✨
 
 Highlights:
